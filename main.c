@@ -97,7 +97,7 @@ void setUp() {
     values = malloc(controllerSize * sizeof(int));
     yankRegister = malloc(controllerSize * sizeof(int));
 
-    char ch;
+    int ch;
     FILE *fp;
 
     fp = fopen("./values.txt", "r"); 
